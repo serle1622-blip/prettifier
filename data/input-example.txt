@@ -1,0 +1,8 @@
+Flight from #LAX to ##EGLL
+Departure: D(2023-04-05T12:30-07:00)
+Arrival: T24(2023-04-06T09:15+01:00)
+
+Passenger city: *#LAX
+
+
+Thank you for choosing Anywhere Holidays!
