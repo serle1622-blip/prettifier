@@ -7,7 +7,7 @@ It reads a text-based itinerary, processes airport codes, dates, times, whitespa
 
 ---
 
-## ✈️ Features
+## Features
 
 - Converts **IATA (#LAX)** and **ICAO (##EGLL)** codes into airport names  
 - Converts **\*#CODE** into city names  
@@ -24,5 +24,5 @@ It reads a text-based itinerary, processes airport codes, dates, times, whitespa
 
 ---
 
-## 📦 Project Structure
+## Project Structure
 
