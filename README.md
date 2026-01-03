@@ -26,3 +26,5 @@ It reads a text-based itinerary, processes airport codes, dates, times, whitespa
 
 ## Project Structure
 
+This project consists of a single Java source file and supporting input files
+used at runtime (input text and airport lookup CSV).
